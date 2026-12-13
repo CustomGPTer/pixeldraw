@@ -12,6 +12,18 @@
 
 Pixel Draw is a pixel art colouring book and studio for children: colour by number, maths colouring, mystery pictures, jigsaws, a pet and character creator, and certificates, with a grown-up PIN. No internet permission and no adverts.
 
+### Colouring and games
+
+- **Colour by number:** With a colour legend.
+- **Maths colouring:** Learn while you colour.
+- **Mystery pictures and jigsaws:** Puzzles from pictures.
+
+### Creating
+
+- **Pixel studio:** Draw, flip, rotate and replay.
+- **Pet and character creator:** Design your own pixel friends.
+- **Bead craft patterns:** With a colour shopping list.
+
 ## Download the Pixel Draw APK
 
 - **Official download:** [torusapps.com/pixeldraw](https://torusapps.com/pixeldraw/), with the app's screens, release notes and privacy X-ray.

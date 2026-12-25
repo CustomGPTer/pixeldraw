@@ -23,6 +23,7 @@ Pixel Draw is a pixel art colouring book and studio for children: colour by numb
 - **Pixel studio:** Draw, flip, rotate and replay.
 - **Pet and character creator:** Design your own pixel friends.
 - **Bead craft patterns:** With a colour shopping list.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in the parent area.
 
 ## Download the Pixel Draw APK
 
